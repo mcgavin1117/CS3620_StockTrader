@@ -1,0 +1,70 @@
+.chart-wrap {
+    height: 360px;
+}
+.ticker-input {
+    max-width: 200px;
+}
+body {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+}
+
+.card {
+  background-color: #3d3d3d;
+  color: #ffffff;
+  border: 1px solid #666;
+  border-radius: 10px;
+}
+
+a {
+  color: #66b2ff;
+}
+a:hover {
+  color: #99ccff;
+}
+
+input, select, textarea {
+  background-color: #4a4a4a;
+  color: #ffffff;
+  border: 1px solid #777;
+}
+input:focus, select:focus, textarea:focus {
+  background-color: #555;
+  color: #fff;
+}
+
+.btn {
+  border: none;
+}
+.btn-primary {
+  background-color: #0077cc;
+}
+.btn-primary:hover {
+  background-color: #0099ff;
+}
+.btn-success {
+  background-color: #2e8b57;
+}
+.btn-success:hover {
+  background-color: #3cb371;
+}
+
+.chart-wrap {
+  height: 360px;
+  background-color: #3d3d3d;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.inline-form { display: inline; }
+.ticker-input { max-width: 200px; }
+
+.btn-outline-light {
+  border-color: #f1f1f1 !important;
+  color: #f1f1f1 !important;
+}
+.btn-outline-light:hover, .btn-outline-light:focus {
+  background: #f1f1f1 !important;
+  color: #111 !important;
+  border-color: #f1f1f1 !important;
+}
